@@ -1,8 +1,8 @@
 # SPDX-FileCopyrightText: 2026 NuewLabs, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 cask "tablibrary" do
-  version "0.3.0"
-  sha256 "56f083db4ec00927622be3e8743fa92dac2f9574b21fed0ef2a9452dae8786f7"
+  version "0.4.0"
+  sha256 "fe00d5e0e0c2c1be9c210f504d3d1ed0d11c0aa0acf22fbed6e6dd32b1fc9c42"
   url "https://github.com/nuewlabs/tablibrary/releases/download/v#{version}/TabLibrary-#{version}.dmg"
   name "TabLibrary"
   desc "Private browsing memory for you and your AI agents"
